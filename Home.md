@@ -16,5 +16,9 @@ Silly Goose Time
 [*Front End*](https://github.com/MSBradshaw/SillyGooseTimeFront)  
 [*Back End*](https://github.com/MSBradshaw/SillyGooseTimeBack)  
 
+## Deployment
+For our front-end, we will be using an AWS S3 Bucket to allow us to serve static HTML and Javascript files. 
+Our plan for backend deployment is to use an AWS EC2 instance.
+
 ## Tracking Stories
 [Story Board](https://trello.com/b/jrlp7jdO/sillygoosetime)
