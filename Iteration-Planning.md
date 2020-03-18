@@ -8,7 +8,7 @@ How we calculate Velocity:
 
 Velocity = sum of story points for all stories completed in this iterations
 
-Story Points Values
+### Story Points Values
 ---
 0 - text change <br />
 1 - feature with a test<br />
