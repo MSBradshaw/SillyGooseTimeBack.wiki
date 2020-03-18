@@ -6,11 +6,16 @@
 
 How we calculate Velocity:
 
-Velocity = sum of story work estimates for all stories completed in this iterations
+Velocity = sum of story points for all stories completed in this iterations
 
-Story work estimate = equal to the number of annotated points associated with a story
+Story Points Values
+---
+0 - text change
+1 - feature with a test
+2 - feature with a test that interacts with other areas of the codebase and may included additional tests
+3 - feature not well defined and should be broken down to 1 and 2 point stories
 
-|Completed Story|Work Estimate|
+|Completed Story|Points|
 |---|---|
 |Example Story|4|
 |   |   |
