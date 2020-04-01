@@ -1,3 +1,5 @@
+# Please see our [*Front End*](https://github.com/MSBradshaw/SillyGooseTimeFront) wiki for the most detailed and up to date information.
+
 ### Welcome to the SillyGooseTimeBack wiki!
 Our team plans to make a web app that will allow a user to find friends in their area. If two or more people _match_ as friends, the app will use their profiles to generate a recommendation for an activity to do with the other friend(s).
 
